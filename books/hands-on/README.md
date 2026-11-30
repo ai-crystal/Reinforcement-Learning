@@ -6,7 +6,7 @@
 
 装环境、看接口、写环境、跑算法、画曲线、查问题，最后把训练好的策略存下来、跑起来、接进程序。每一章都有一个能单独运行的脚本，跑完把结果存成 JSON，插图脚本再从那里读数据。
 
-共 19 章 · 105 页
+共 19 章 · 189 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Reinforcement-Learning/output/v2-hands-on.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

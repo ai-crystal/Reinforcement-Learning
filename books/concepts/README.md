@@ -6,7 +6,7 @@
 
 读完能看懂一条技术新闻在说什么，也能把一个新名词放回它该在的位置。
 
-共 21 章 · 254 页
+共 21 章 · 235 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Reinforcement-Learning/output/v1-concepts.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
