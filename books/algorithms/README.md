@@ -6,7 +6,7 @@
 
 从马尔可夫决策过程开始，推贝尔曼方程，讲清动态规划、时序差分、Q 学习之间的关系。然后进入函数逼近，解释换掉表格之后训练为什么变得不稳定。策略梯度部分给出定理的推导，说明优势函数和广义优势估计在降低什么。再往后是连续动作、离线强化学习、基于模型的方法，最后一章讲怎么核对结果。
 
-共 20 章 · 168 页
+共 20 章
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Reinforcement-Learning/output/v3-algorithms.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 

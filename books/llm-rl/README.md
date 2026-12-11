@@ -6,7 +6,7 @@
 
 同名的方法在这里换了样子。PPO 要同时放四个模型，DPO 把强化学习化简成一个分类问题，GRPO 干脆去掉价值网络，可验证奖励让推理能力第一次变成可以直接训练的东西。
 
-共 19 章 · 153 页
+共 19 章
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Reinforcement-Learning/output/v4-llm.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
